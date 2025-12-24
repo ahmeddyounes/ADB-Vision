@@ -1,0 +1,191 @@
+/* Root styling */
+.root-pane {
+    -fx-background-color: #1e1e1e;
+}
+
+/* Header */
+.header {
+    -fx-background-color: #2d2d2d;
+    -fx-border-color: #3d3d3d;
+    -fx-border-width: 0 0 1 0;
+}
+
+.app-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.status-label {
+    -fx-text-fill: #888888;
+    -fx-font-size: 12px;
+}
+
+/* Panels */
+.panel {
+    -fx-background-color: #252526;
+    -fx-background-radius: 8;
+    -fx-padding: 15;
+}
+
+.panel-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #cccccc;
+}
+
+/* Device list */
+.device-list {
+    -fx-background-color: #1e1e1e;
+    -fx-background-radius: 4;
+    -fx-border-color: #3d3d3d;
+    -fx-border-radius: 4;
+}
+
+.device-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #cccccc;
+    -fx-padding: 8 12;
+}
+
+.device-list .list-cell:selected {
+    -fx-background-color: #094771;
+    -fx-text-fill: #ffffff;
+}
+
+.device-list .list-cell:hover:filled {
+    -fx-background-color: #2a2d2e;
+}
+
+/* Buttons */
+.action-button, .primary-button, .secondary-button, .record-button {
+    -fx-padding: 10 20;
+    -fx-font-size: 13px;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+}
+
+.action-button {
+    -fx-background-color: #0e639c;
+    -fx-text-fill: white;
+}
+
+.action-button:hover {
+    -fx-background-color: #1177bb;
+}
+
+.action-button:disabled {
+    -fx-background-color: #3d3d3d;
+    -fx-text-fill: #888888;
+}
+
+.primary-button {
+    -fx-background-color: #0e639c;
+    -fx-text-fill: white;
+}
+
+.primary-button:hover {
+    -fx-background-color: #1177bb;
+}
+
+.primary-button:disabled {
+    -fx-background-color: #3d3d3d;
+    -fx-text-fill: #888888;
+}
+
+.secondary-button {
+    -fx-background-color: #3d3d3d;
+    -fx-text-fill: #cccccc;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #505050;
+}
+
+.record-button {
+    -fx-background-color: #c42b1c;
+    -fx-text-fill: white;
+}
+
+.record-button:hover {
+    -fx-background-color: #d83b2b;
+}
+
+.record-button:disabled {
+    -fx-background-color: #3d3d3d;
+    -fx-text-fill: #888888;
+}
+
+/* Text fields */
+.text-field {
+    -fx-background-color: #3c3c3c;
+    -fx-text-fill: #cccccc;
+    -fx-border-color: #3d3d3d;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 8;
+}
+
+.text-field:focused {
+    -fx-border-color: #0e639c;
+}
+
+.field-label {
+    -fx-text-fill: #888888;
+    -fx-font-size: 12px;
+}
+
+/* Status bar */
+.status-bar {
+    -fx-background-color: #007acc;
+}
+
+.status-text {
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+}
+
+.last-action-text {
+    -fx-text-fill: rgba(255, 255, 255, 0.8);
+    -fx-font-size: 11px;
+}
+
+/* Progress bar */
+.progress-bar {
+    -fx-accent: #0e639c;
+    -fx-background-color: #3d3d3d;
+    -fx-background-radius: 4;
+}
+
+.progress-bar .bar {
+    -fx-background-radius: 4;
+}
+
+/* Separator */
+.separator .line {
+    -fx-border-color: #3d3d3d;
+}
+
+/* Scroll bars */
+.scroll-bar {
+    -fx-background-color: #252526;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #424242;
+    -fx-background-radius: 4;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #4f4f4f;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-background-color: #888888;
+}

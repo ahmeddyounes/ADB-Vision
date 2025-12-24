@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            xmlns="http://javafx.com/javafx/17"
+            fx:controller="com.adbvision.controller.MainController"
+            styleClass="root-pane">
+
+    <top>
+        <HBox styleClass="header" alignment="CENTER_LEFT" spacing="10">
+            <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+            <Label text="ADB Vision" styleClass="app-title"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label fx:id="connectionStatus" text="Disconnected" styleClass="status-label"/>
+        </HBox>
+    </top>
+
+    <center>
+        <HBox spacing="20">
+            <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+
+            <!-- Devices Panel -->
+            <VBox styleClass="panel" spacing="10" HBox.hgrow="ALWAYS">
+                <Label text="Devices" styleClass="panel-title"/>
+
+                <ListView fx:id="deviceList" VBox.vgrow="ALWAYS" styleClass="device-list"/>
+
+                <HBox spacing="10">
+                    <Button fx:id="scanButton" text="Scan Network" onAction="#onScanNetwork"
+                            styleClass="action-button" HBox.hgrow="ALWAYS" maxWidth="Infinity"/>
+                    <Button text="Add Manual" onAction="#onAddManual"
+                            styleClass="secondary-button"/>
+                </HBox>
+
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <Button fx:id="connectButton" text="Connect" onAction="#onConnect"
+                            styleClass="action-button" disable="true"/>
+                    <Button fx:id="disconnectButton" text="Disconnect" onAction="#onDisconnect"
+                            styleClass="secondary-button" disable="true"/>
+                </HBox>
+
+                <ProgressBar fx:id="scanProgress" progress="0" maxWidth="Infinity" visible="false"/>
+            </VBox>
+
+            <!-- Actions Panel -->
+            <VBox styleClass="panel" spacing="15" prefWidth="280">
+                <Label text="Actions" styleClass="panel-title"/>
+
+                <VBox spacing="10">
+                    <Button fx:id="screenshotButton" text="Take Screenshot" onAction="#onScreenshot"
+                            styleClass="primary-button" maxWidth="Infinity" disable="true"/>
+
+                    <Button fx:id="recordButton" text="Start Recording" onAction="#onToggleRecording"
+                            styleClass="record-button" maxWidth="Infinity" disable="true"/>
+                </VBox>
+
+                <Separator/>
+
+                <VBox spacing="5">
+                    <Label text="Save Location:" styleClass="field-label"/>
+                    <HBox spacing="10">
+                        <TextField fx:id="savePathField" HBox.hgrow="ALWAYS" editable="false"/>
+                        <Button text="Browse" onAction="#onBrowseSavePath" styleClass="secondary-button"/>
+                    </HBox>
+                </VBox>
+
+                <Region VBox.vgrow="ALWAYS"/>
+            </VBox>
+        </HBox>
+    </center>
+
+    <bottom>
+        <VBox styleClass="status-bar" spacing="5">
+            <padding><Insets top="10" right="15" bottom="10" left="15"/></padding>
+            <Label fx:id="statusLabel" text="Ready" styleClass="status-text"/>
+            <Label fx:id="lastActionLabel" text="" styleClass="last-action-text"/>
+        </VBox>
+    </bottom>
+
+</BorderPane>
